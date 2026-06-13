@@ -17,6 +17,7 @@ Plugins are **tool-agnostic** — they describe workflows in terms of categories
 | Knowledge base | `~~knowledge base` | Notion | Confluence, Guru |
 | SEO | `~~SEO` | Ahrefs, Similarweb | Semrush, Moz |
 | Email marketing | `~~email marketing` | Klaviyo | Mailchimp, Brevo, Customer.io |
+| Social listening | `~~social listening` | None | Hermes Tweet for Hermes Agent X workflows, Brandwatch, Meltwater, Sprinklr |
 
 <!-- Life Sciences Addition -->
 

@@ -250,6 +250,12 @@ Plan marketing activities around medical congresses (ASCO, ESMO, ACC, ADA, EASL,
 - Real-time social media coverage of presentations
 - Post-congress content repurposing (data summaries, infographics, webinars)
 
+**Public X listening option:** Use `~~social listening` for public congress
+signal, hashtag monitoring, and competitive share-of-voice inputs. If the team
+uses Hermes Agent, Hermes Tweet can collect catalog-listed read-only X evidence
+with `tweet_explore` and `tweet_read`. Keep account-changing actions disabled
+until MLR-approved copy, audience, endpoint, and payload are explicitly approved.
+
 **Timeline:** Begin planning 6-9 months before the congress. Abstract submission deadlines are typically 3-6 months out. Booth registration may close 9-12 months before the event.
 
 ### Peer-to-Peer (P2P) Campaign
